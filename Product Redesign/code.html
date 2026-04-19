@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&amp;family=Nunito+Sans:ital,wght@0,200..1000;1,200..1000&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-container": "#78a886",
+                        "on-surface-variant": "#4a4e4a",
+                        "on-error": "#ffffff",
+                        "inverse-surface": "#2e3230",
+                        "background": "#faf6f0",
+                        "on-error-container": "#690005",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed": "#c8e8d0",
+                        "on-surface": "#2e3230",
+                        "on-primary-fixed": "#002110",
+                        "tertiary-fixed": "#f8e0a8",
+                        "surface-bright": "#faf6f0",
+                        "secondary": "#6b6358",
+                        "primary-fixed-dim": "#8ecf9e",
+                        "surface-container": "#f0ece4",
+                        "on-secondary-container": "#5e5548",
+                        "primary": "#4a7c59",
+                        "tertiary-container": "#c4a66a",
+                        "outline": "#74796e",
+                        "on-tertiary-fixed": "#221a05",
+                        "surface-container-low": "#f5f1ea",
+                        "secondary-fixed-dim": "#d4ccbf",
+                        "secondary-fixed": "#f0e8db",
+                        "outline-variant": "#c4c8bc",
+                        "on-primary-fixed-variant": "#2a6038",
+                        "on-secondary-fixed-variant": "#4a4538",
+                        "on-primary-container": "#d8f0de",
+                        "surface-container-high": "#eae6de",
+                        "error-container": "#ffdad8",
+                        "inverse-primary": "#8ecf9e",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed-dim": "#dcc48e",
+                        "tertiary": "#705c30",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed": "#1e1a13",
+                        "inverse-on-surface": "#f5f0e8",
+                        "on-tertiary-container": "#554020",
+                        "on-background": "#2e3230",
+                        "surface": "#faf6f0",
+                        "on-tertiary-fixed-variant": "#554020",
+                        "surface-dim": "#dbd7cf",
+                        "error": "#b83230",
+                        "surface-tint": "#4a7c59",
+                        "secondary-container": "#f0e8db",
+                        "surface-variant": "#e4e0d8",
+                        "surface-container-highest": "#e4e0d8",
+                        "on-tertiary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Literata"],
+                        "body": ["Nunito Sans"],
+                        "label": ["Nunito Sans"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Nunito Sans', sans-serif; line-height: 1.6; }
+        h1, h2, h3 { font-family: 'Literata', serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface">
+<!-- TopNavBar -->
+<nav class="bg-[#faf6f0]/90 dark:bg-stone-900/90 backdrop-blur-md border-b border-stone-200/40 dark:border-stone-800/40 shadow-[0_4px_20px_rgba(46,50,48,0.06)] docked full-width top-0 sticky z-50">
+<div class="flex justify-between items-center px-6 py-4 w-full max-w-7xl mx-auto">
+<span class="font-['Literata'] text-2xl font-bold text-[#4a7c59] dark:text-emerald-500" style="">Auralign Theraputics</span>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-[#4a7c59] dark:text-emerald-400 font-bold border-b-2 border-[#4a7c59] pb-1 font-['Nunito_Sans'] text-sm tracking-tight hover:text-[#705c30] transition-all duration-300" href="#" style="">Massage Chairs</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium font-['Nunito_Sans'] text-sm tracking-tight hover:text-[#705c30] transition-all duration-300" href="#" style="">Massage Guns</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium font-['Nunito_Sans'] text-sm tracking-tight hover:text-[#705c30] transition-all duration-300" href="#" style="">Relief Wraps</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium font-['Nunito_Sans'] text-sm tracking-tight hover:text-[#705c30] transition-all duration-300" href="#" style="">Our Science</a>
+</div>
+<div class="flex items-center gap-5">
+<button class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-colors" style="">shopping_basket</button>
+<button class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-colors" style="">account_circle</button>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-label text-sm font-bold shadow-md hover:opacity-90 transition-all" style="">Shop Now</button>
+</div>
+</div>
+</nav>
+<main class="max-w-7xl mx-auto px-6 py-12">
+<!-- Hero Section -->
+<header class="mb-20 text-center max-w-3xl mx-auto">
+<span class="text-tertiary font-label font-bold tracking-widest uppercase text-xs mb-4 block" style="">Rooted in relaxation</span>
+<h1 class="text-5xl md:text-6xl text-on-surface leading-tight mb-6 font-medium" style="">Experience deep, natural recovery.</h1>
+<p class="text-on-surface-variant text-lg md:text-xl font-body" style="">Our therapeutic ecosystem combines ancient botanical wisdom with modern AI precision to ground your body and lift your spirit.</p>
+</header>
+<!-- Product Grid (Updated for equal distribution) -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 items-stretch">
+<!-- AI Massage Chair Pro -->
+<section class="bg-surface-container-low rounded-xl overflow-hidden shadow-[0_4px_20px_rgba(46,50,48,0.06)] flex flex-col h-full">
+<div class="h-64 relative overflow-hidden shrink-0">
+<video autoplay="" class="w-full h-full object-cover" loop="" muted="" playsinline="">
+<source src="Flow_202604170646.mp4" type="video/mp4"/>
+</video>
+<div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent pointer-events-none"></div>
+</div>
+<div class="p-8 flex-1 flex flex-col">
+<div class="flex items-center gap-2 mb-4">
+<span class="bg-tertiary-container/20 text-on-tertiary-container text-[10px] font-bold px-2 py-1 rounded uppercase tracking-wider" style="">Premium Series</span>
+<div class="flex text-tertiary">
+<span class="material-symbols-outlined text-xs" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined text-xs" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined text-xs" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined text-xs" style='font-variation-settings: "FILL" 1;'>star</span>
+<span class="material-symbols-outlined text-xs" style='font-variation-settings: "FILL" 1;'>star</span>
+</div>
+</div>
+<h2 class="text-2xl font-bold mb-1" style="">AI Massage Chair Pro</h2>
+<p class="text-xl font-headline text-primary mb-6" style="">$3,499</p>
+<ul class="space-y-4 mb-8">
+<li class="flex items-center gap-3 text-on-surface-variant text-sm" style="">
+<span class="material-symbols-outlined text-primary bg-primary/10 p-1 rounded-full text-xs" style="">settings_input_component</span>
+                        4D adaptive touch rollers
+                    </li>
+<li class="flex items-center gap-3 text-on-surface-variant text-sm" style="">
+<span class="material-symbols-outlined text-primary bg-primary/10 p-1 rounded-full text-xs" style="">thermostat</span>
+                        Infrared heat therapy
+                    </li>
+<li class="flex items-center gap-3 text-on-surface-variant text-sm" style="">
+<span class="material-symbols-outlined text-primary bg-primary/10 p-1 rounded-full text-xs" style="">air</span>
+                        Zero-gravity spinal decomp.
+                    </li>
+</ul>
+<div class="mt-auto">
+<button class="bg-primary text-on-primary w-full py-3 rounded-lg font-bold hover:scale-[0.98] transition-transform flex items-center justify-center gap-2" style="">Add to Basket</button>
+</div>
+</div>
+</section>
+<!-- Percussive Massage Gun X2 -->
+<section class="bg-surface-container rounded-xl overflow-hidden shadow-[0_4px_20px_rgba(46,50,48,0.06)] flex flex-col h-full">
+<div class="h-64 relative overflow-hidden shrink-0">
+<video autoplay="" class="w-full h-full object-cover" loop="" muted="" playsinline="">
+<source src="Flow_202604170703.mp4" type="video/mp4"/>
+</video>
+</div>
+<div class="p-8 flex-1 flex flex-col">
+<h2 class="text-2xl font-bold mb-1" style="">Percussive Massage Gun X2</h2>
+<p class="text-xl font-headline text-primary mb-4" style="">$249</p>
+<p class="text-on-surface-variant mb-6 text-sm" style="">Professional recovery in the palm of your hand. 6 interchangeable heads for targeted relief.</p>
+<div class="grid grid-cols-2 gap-4 mb-8">
+<div class="bg-surface-container-high p-3 rounded-lg text-center">
+<span class="material-symbols-outlined text-tertiary block mb-1" style="">speed</span>
+<span class="text-[10px] uppercase font-bold text-on-surface-variant" style="">Pressure Sensors</span>
+</div>
+<div class="bg-surface-container-high p-3 rounded-lg text-center">
+<span class="material-symbols-outlined text-tertiary block mb-1" style="">smartphone</span>
+<span class="text-[10px] uppercase font-bold text-on-surface-variant" style="">App Programs</span>
+</div>
+</div>
+<div class="mt-auto">
+<button class="border-2 border-primary text-primary w-full py-3 rounded-lg font-bold hover:bg-primary hover:text-on-primary transition-colors" style="">
+                        Add to Basket
+                    </button>
+</div>
+</div>
+</section>
+<!-- Hand-Wrist Relief Wrap -->
+<section class="bg-surface-container-high rounded-xl overflow-hidden shadow-[0_4px_20px_rgba(46,50,48,0.06)] flex flex-col h-full">
+<div class="h-64 relative overflow-hidden shrink-0">
+<video autoplay="" class="w-full h-full object-cover" loop="" muted="" playsinline="">
+<source src="Video_Regeneration_With_Specific_Instructions.mp4" type="video/mp4"/>
+</video>
+</div>
+<div class="p-8 flex-1 flex flex-col">
+<h2 class="text-2xl font-bold mb-1" style="">Hand-Wrist Relief Wrap</h2>
+<p class="text-xl font-headline text-primary mb-4" style="">$179</p>
+<p class="text-on-surface-variant mb-6 text-sm" style="">360° medical-grade compression with intelligent warmth modulation for active recovery.</p>
+<ul class="space-y-4 mb-8">
+<li class="flex items-center gap-2 text-xs font-bold text-on-surface-variant" style="">
+<span class="material-symbols-outlined text-xs text-primary" style='font-variation-settings: "FILL" 1;'>check_circle</span>
+                        Cordless &amp; Rechargeable
+                    </li>
+<li class="flex items-center gap-2 text-xs font-bold text-on-surface-variant" style="">
+<span class="material-symbols-outlined text-xs text-primary" style='font-variation-settings: "FILL" 1;'>check_circle</span>
+                        Moisture-wicking Fabric
+                    </li>
+<li class="flex items-center gap-2 text-xs font-bold text-on-surface-variant" style="">
+<span class="material-symbols-outlined text-xs text-primary" style='font-variation-settings: "FILL" 1;'>check_circle</span>
+                        Anatomical Contoured Fit
+                    </li>
+</ul>
+<div class="mt-auto">
+<button class="border-2 border-primary text-primary w-full py-3 rounded-lg font-bold hover:bg-primary hover:text-on-primary transition-colors" style="">
+                        Add to Basket
+                    </button>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-[#faf6f0] dark:bg-stone-950 full-width py-8 px-8"><div class="max-w-7xl mx-auto border-t border-stone-200 dark:border-stone-800 opacity-20"></div></footer>
+</body></html>

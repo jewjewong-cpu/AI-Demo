@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Auralign Therapeutics to get the right massage therapy product.">
+  <title>Auralign Therapeutics | Contact</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;600;700&family=Nunito+Sans:ital,opsz,wght@0..76,400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Auralign Therapeutics home">
+        <img src="auralign-logo.png" alt="Auralign Therapeutics logo">
+      </a>
+      <nav class="main-nav">
+        <div class="main-nav-links">
+          <a href="index.html#about-us">About Us</a>
+          <a href="products.html">Products</a>
+          <a href="reviews.html">Reviews</a>
+          <a href="quiz.html">Pain Quiz</a>
+          <a href="faq.html">Q&amp;A</a>
+        </div>
+        <a href="contact.html" class="btn btn-sm">Get Product</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section get-product-terra" aria-labelledby="get-product-heading">
+      <div class="container">
+        <div class="section-head centered">
+          <h2 id="get-product-heading">Get Your Product</h2>
+          <p class="section-intro">Send your contact info and our team will help you choose and order the right device.</p>
+        </div>
+        <form id="contactForm" class="contact-form">
+          <div class="field-row">
+            <div class="field">
+              <label for="name">Full Name</label>
+              <input id="name" name="name" type="text" required placeholder="Jordan Lee">
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required placeholder="you@example.com">
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="phone">Phone Number</label>
+              <input id="phone" name="phone" type="tel" required placeholder="+1 (555) 555-0182">
+            </div>
+            <div class="field">
+              <label for="interest">Product Interest</label>
+              <select id="interest" name="interest">
+                <option value="chair">AI Massage Chair Pro</option>
+                <option value="gun">Percussive Massage Gun X2</option>
+                <option value="wrap">Hand-Wrist Relief Wrap</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="message">Pain or recovery goals</label>
+            <textarea id="message" name="message" rows="4" placeholder="Share where you are experiencing pain and what relief you are looking for."></textarea>
+          </div>
+          <button type="submit" class="btn btn-block">Send Request</button>
+          <p id="formMessage" class="form-message" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p class="footer-branding">
+        <img src="auralign-logo.png" alt="Auralign Therapeutics logo">
+        <span>&copy; 2026 Auralign Therapeutics. Intelligent massage solutions for modern pain relief.</span>
+      </p>
+      <a href="index.html">Home</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

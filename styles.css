@@ -443,7 +443,41 @@ button.btn:disabled {
   --terra-outline: rgba(196, 200, 188, 0.65);
   --terra-shadow: 0 4px 20px rgba(46, 50, 48, 0.06);
 
+  position: relative;
+  overflow: hidden;
   background: var(--terra-bg);
+}
+
+.quiz-terra::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("manmassage1.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0.22;
+  filter: saturate(0.92) contrast(1.05) brightness(0.98);
+  transform: scale(1.02);
+  pointer-events: none;
+}
+
+.quiz-terra::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(250, 246, 240, 0) 0%,
+    rgba(250, 246, 240, 0.72) 52%,
+    var(--terra-bg) 100%
+  );
+  pointer-events: none;
+}
+
+.quiz-terra .container {
+  position: relative;
+  z-index: 1;
 }
 
 .quiz-terra .section-head h2 {
